@@ -4,8 +4,8 @@ date: '2025-06-08T05:45:50+09:00'
 draft: false
 title: 'PaperModの初期設定'
 tags:
-    - Hugo
-    - Hugo-PaperMod
+    - hugo
+    - hugo-papermod
 ---
 
 ## PaperModのインストール
