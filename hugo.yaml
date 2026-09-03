@@ -16,6 +16,9 @@ outputs:
 
 menu:
   main:
+    - name: Works
+      url: works
+      weight: 1
     - name: Archive
       url: archives
       weight: 5
