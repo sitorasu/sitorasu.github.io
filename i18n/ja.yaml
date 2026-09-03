@@ -6,12 +6,12 @@
 
 - id: read_time
   translation:
-    one : "1 min"
+    one: "1 min"
     other: "{{ .Count }} min"
 
 - id: words
   translation:
-    one : "word"
+    one: "word"
     other: "{{ .Count }} words"
 
 - id: toc
@@ -33,7 +33,7 @@
   translation: "Copied!"
 
 - id: date
-  translation: "作成日"
+  translation: "作成"
 
 - id: lastmod
-  translation: "最終更新日"
+  translation: "更新"
