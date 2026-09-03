@@ -1,5 +1,5 @@
 baseURL: https://sitorasu.github.io/
-languageCode: ja-jp
+locale: ja-jp
 title: ボトルメール
 defaultContentLanguage: ja
 hasCJKLanguage: true
