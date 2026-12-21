@@ -3,6 +3,12 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "README.md"
+      - ".gitignore"
+      - ".github/workflows/hugo.yaml"
+      - ".githooks/**"
+      - ".devcontainer/**"
   workflow_dispatch:
 permissions:
   contents: read
