@@ -14,6 +14,11 @@
       "version": "1.8.2",
       "resolved": "ghcr.io/devcontainers/features/python@sha256:3ef2d12f8b479739b5975db7029250302b9b695c31103b8d409978fa27e9fbb5",
       "integrity": "sha256:3ef2d12f8b479739b5975db7029250302b9b695c31103b8d409978fa27e9fbb5"
+    },
+    "ghcr.io/prplecake/devcontainer-features/dart-sass:1": {
+      "version": "1.0.0",
+      "resolved": "ghcr.io/prplecake/devcontainer-features/dart-sass@sha256:9e53545eecb1161710e5a3559bae4d1d42038db84d31f784e4f36249f7bea7c5",
+      "integrity": "sha256:9e53545eecb1161710e5a3559bae4d1d42038db84d31f784e4f36249f7bea7c5"
     }
   }
 }
