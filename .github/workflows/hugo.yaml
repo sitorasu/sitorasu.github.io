@@ -17,6 +17,7 @@ on:
       - ".gitignore"
       - ".githooks/**"
       - ".devcontainer/**"
+      - "scripts/**"
   workflow_dispatch:
 permissions:
   contents: read
