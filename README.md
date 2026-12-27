@@ -10,7 +10,7 @@ cd sitorasu.github.io
 git config --local core.hooksPath .githooks
 ```
 
-Git Hooksの設定はpre-commitフックでフロントマターの`date`/`lastmod`フィールドを自動更新するために必要。自動更新したくない場合は`git commit`に`-n`オプションをつけるとpre-commitフックをスキップできる。
+Git Hooksの設定はpre-commitフックでフロントマターの`lastmod`フィールドの更新をチェックするために必要。`git commit`に`-n`オプションをつけるとチェックをスキップできる。
 
 ## 記事の追加
 
