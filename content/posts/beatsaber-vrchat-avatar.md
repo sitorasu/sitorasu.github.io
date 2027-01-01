@@ -6,7 +6,7 @@ title: 'VRChatのアバターでBeat Saberをプレイする動画を撮る方�
 
 YouTubeやXでBeat Saberの動画を検索するとVRChatのアバターでプレイしているのを見かけます。こういった動画では多くの場合Beat SaberにModを入れてアバターの表示やカメラの設定を行っています。
 
-自分もやってみたくて方法を調べたのですが、Webを探すと様々な方法があってどれが手っ取り早いのかわからないという問題があります。また前提となるModの基本知識までは触れられていないことが多く、全くの初心者からすると少しハードルが高いと思います。
+自分もやってみたくて方法を調べたのですが、Webを探すと様々な方法があってどれが手っ取り早いのかわからないという問題があります。また、前提となるModの基本知識までは触れられていないことが多く、全くの初心者からすると少しハードルが高いと思います。
 
 そこでこの記事ではBeat SaberのModに関する知識を持たないVRChatterに向けて、VRChatのアバターでBeat Saberをプレイする動画を撮る手っ取り早い方法を紹介します。
 
@@ -67,7 +67,7 @@ Steamにログインできたら、左サイドバー下部の＋を押してBea
 
 ## 必要なModをBeat Saberにインストールする
 
-インストールしたBeat Saber 1.47.0に必要なModをインストールしていきます。
+インストールしたBeat Saberに必要なModをインストールしていきます。
 
 まずModsタブを開いてInstall or updateを押します。これで他のModが動作するために必要な基本の部品が入ります。
 
@@ -78,7 +78,7 @@ Steamにログインできたら、左サイドバー下部の＋を押してBea
 | NegishioAvatar | VRChatのアバターをBeat Saber内に表示する     |
 | CameraPlus     | Beat Saberのウインドウに任意の視点からの映像を表示する |
 
-NegishioAvatarは以下のリンクから入手し、zipの中の1.47.0というフォルダの中身をBeat Saberのインストール先に上書きコピーしてください。今Modを入れようとしているBeat Saberのインストール先はBSManagerの歯車マークから開けます。
+NegishioAvatarは以下のリンクから入手し、zipの中の1.47.0というフォルダの中身をBeat Saberのインストール先に上書きコピーしてください。Beat Saberのインストール先はBSManagerの歯車マークから開けます。
 
 [ビートセイバー用アバター表示mod α版！ - ねぎしおのしおしおショップ - BOOTH](https://negishioshio.booth.pm/items/9411464)
 
@@ -128,7 +128,27 @@ Unityのコンソールにエラーが出てなければ変換成功です。Mod
 
 ## 動画を撮影する
 
-Beat SaberのウインドウをOBSなどでキャプチャするだけです。ただ、Beat Saber 1.47.0かつOBSの場合は曲の開始・終了に合わせて自動で録画を開始・終了する手段があるので紹介しておきます。
+Beat SaberのウインドウをOBSなどでキャプチャするだけです。おまけで、Beat Saber 1.47.0かつOBSの場合は曲の開始・終了に合わせて自動で録画を開始・終了する手段があるので紹介します。
+
+BSManagerでの作業
+
+1. Modsタブを開く
+2. OBSControlにチェックをいれる
+3. Install or updateを押す
+
+OBSでの作業
+
+1. OBSを起動する
+2. Tools > Web Socket Server Settingsを開く
+3. Enable Web Socket Serverにチェックを入れる
+4. Show Connect Infoを押す
+5. 表示された情報をメモする
+
+Beat Saberでの作業
+
+1. OBSControlの設定を開く
+2. メモした情報を入力する
+3. 自動録画をオンにする
 
 ## まとめ
 
